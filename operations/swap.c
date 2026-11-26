@@ -6,7 +6,7 @@
 /*   By: yderbas <yderbas@learner.42.tech>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 15:17:10 by yderbas           #+#    #+#             */
-/*   Updated: 2026/11/07 13:43:07 by yderbas          ###   ########.fr       */
+/*   Updated: 2026/11/20 16:55:30 by dalqutob         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include "push_swap.h"
@@ -26,25 +26,34 @@ static int	swap_stack(t_stack **stack)
 	return (1);
 }
 
-void	sa(t_stack **stack_a)
+void	sa(t_push_swap*ps)
 {
-	if (swap_stack(stack_a))
+	if (swap_stack(&ps->a))
+    {  
+        ps->count[0]++;
 		write (1, "sa\n", 3);
 }
-
-void	sb(t_stack **stack_b)
-{
-	if (swap_stack(stack_b))
-		write (1, "sb\n", 3);
 }
 
-void	ss(t_stack **stack_a, t_stack **stack_b)
+void	sb(t_push_swap*ps)
+{
+	if (swap_stack(&ps->b))
+    {
+        ps->count[1]++;
+		write (1, "sb\n", 3);
+}
+}
+
+void	ss(t_push_swap*ps)
 {
 	int	a;
 	int	b;
 
-	a = swap_stack(stack_a);
-	b = swap_stack(stack_b);
+	a = swap_stack(&ps->a);
+	b = swap_stack(&ps->b);
 	if (a || b)
+    {
+        ps->count[2]++;
 		write (1, "ss\n", 3);
+    }
 }

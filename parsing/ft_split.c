@@ -6,7 +6,7 @@
 /*   By: dalqutob <dalqutob@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 11:28:43 by dalqutob          #+#    #+#             */
-/*   Updated: 2026/11/14 13:08:54 by dalqutob         ###   ########.fr       */
+/*   Updated: 2026/11/19 13:28:05 by dalqutob         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ static int	count_word(char const *s, char c)
 	count = 0;
 	in_word = 0;
 	while (*s != '\0')
-	{
+    {
 		if (*s != c && !in_word)
 		{
 			count++;

@@ -6,7 +6,8 @@
 /*   By: yderbas <yderbas@learner.42.tech>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:37:15 by yderbas           #+#    #+#             */
-/*   Updated: 2026/11/19 11:20:49 by yderbas          ###   ########.fr       */
+/*   Updated: 2026/11/26 20:17:42 by dalqutob         ###   ########.fr       */
+/*   Updated: 2026/11/14 13:11:28 by dalqutob         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #ifndef PUSH_SWAP_H
@@ -14,6 +15,7 @@
 
 # include <stdlib.h>
 # include <unistd.h>
+# include <limits.h>
 
 typedef struct s_stack
 {
@@ -35,21 +37,26 @@ typedef struct s_push_swap
 t_stack  *new_node(int value);
 t_stack  *create_stack(int *numbers, int size);
 void     free_stack(t_stack **stc);
-void    pb(t_stack **stc_a, t_stack **stc_b);
-void    pa(t_stack **stc_a, t_stack **stc_b);
-void    sa(t_stack **stack_a);
-void    sb(t_stack **stack_b);
-void    ss(t_stack **stack_a, t_stack **stack_b);
+void    pb(t_push_swap*ps);
+void    pa(t_push_swap*ps);
+void    sa(t_push_swap*ps);
+void    sb(t_push_swap*ps);
+void    ss(t_push_swap*ps);
 int     parse_num(char *str, int *result);
 int     has_duplicates(t_stack *stack);
-int     parse_args(int argc, char **argv);
+int     parse_args(int argc, char **argv,t_push_swap*ps);
 int     check_errors(t_stack *stack);
-void	ra(t_stack **stc_a);
-void	rb(t_stack **stc_b);
-void	rr(t_stack **stc_a, t_stack **stc_b);
-void	rra(t_stack **stc_a);
-void	rrb(t_stack **stc_b);
-void	rrr(t_stack **stc_a, t_stack **stc_b);
+void	ra(t_push_swap*ps);
+void	rb(t_push_swap*ps);
+void	rr(t_push_swap*ps);
+void	rra(t_push_swap*ps);
+void	rrb(t_push_swap*ps);
+void	rrr(t_push_swap*ps);
 double	compute_disorder(t_stack *stack);
 void	index_stack(t_stack *stack);
+char	**ft_split(char const *s, char c);
+void print_operations(t_push_swap *ps);
+void print_disorder(t_push_swap *ps);
+void print_bench(t_push_swap *ps);
 #endif
+

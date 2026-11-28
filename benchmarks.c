@@ -6,10 +6,10 @@
 /*   By: dalqutob <dalqutob@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 18:01:34 by dalqutob          #+#    #+#             */
-/*   Updated: 2026/11/26 20:17:09 by dalqutob         ###   ########.fr       */
+/*   Updated: 2026/11/28 14:46:15 by dalqutob         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
+#include"push_swap.h"
 static int	total_operations(t_push_swap *ps)
 {
 	int	i;

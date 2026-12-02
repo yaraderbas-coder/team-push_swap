@@ -77,13 +77,23 @@ int	parse_args(int argc, char **argv, t_push_swap *ps)
 	if (!args)
 		return (0);
 	if (count == 0)
+	{
+		if(argc == 2)
+			free_args(args);
 		return (0);
+	}
 	stack_num = malloc(sizeof(int) * count);
 	if (!stack_num)
+	{
+		if(argc == 2)
+			free_args(args);
 		return (0);
+	}
 	if (!fill_stack_num(stack_num, args))
 	{
 		free(stack_num);
+		if(argc == 2)
+			free_args(args);
 		return (0);
 	}
 	ps->a = create_stack(stack_num, count);

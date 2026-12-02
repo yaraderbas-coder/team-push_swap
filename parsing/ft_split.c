@@ -6,11 +6,11 @@
 /*   By: dalqutob <dalqutob@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 11:28:43 by dalqutob          #+#    #+#             */
-/*   Updated: 2026/11/19 13:28:05 by dalqutob         ###   ########.fr       */
+/*   Updated: 2026/12/02 10:32:16 by yderbas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <push_swap.h>
+#include "push_swap.h"
 
 static int	count_word(char const *s, char c)
 {

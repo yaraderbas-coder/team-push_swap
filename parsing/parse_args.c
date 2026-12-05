@@ -1,4 +1,3 @@
-
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
@@ -6,14 +5,13 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: yderbas <yderbas@learner.42.tech>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/07 09:45:16 by yderbas           #+#    #+#             */
-/*   Updated: 2026/11/19 13:09:48 by dalqutob         ###   ########.fr       */
+/*   Created: 2026/12/05 17:17:30 by yderbas           #+#    #+#             */
+/*   Updated: 2026/12/05 17:17:42 by yderbas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
 #include "push_swap.h"
 
-	static int fill_stack_num(int *stack_num, char **args)
+static int	fill_stack_num(int *stack_num, char **args)
 {
 	int	i;
 	int	result;
@@ -52,6 +50,31 @@ static char	**get_args(int argc, char **argv, int *count)
 	return (args);
 }
 
+static int	build_stack(char **args, int count, t_push_swap *ps)
+{
+	int	*stack_num;
+
+	stack_num = malloc(sizeof(int) * count);
+	if (!stack_num)
+		return (-1);
+	if (!fill_stack_num(stack_num, args))
+	{
+		free(stack_num);
+		return (-1);
+	}
+	ps->a = create_stack(stack_num, count);
+	free(stack_num);
+	if (!ps->a)
+		return (-1);
+	if (check_errors(ps->a))
+	{
+		free_stack(&ps->a);
+		return (-1);
+	}
+	ps->size = count;
+	return (1);
+}
+
 static void	free_args(char **args)
 {
 	int	i;
@@ -67,46 +90,20 @@ static void	free_args(char **args)
 
 int	parse_args(int argc, char **argv, t_push_swap *ps)
 {
-	char **args;
-	int count;
-	int *stack_num;
+	char	**args;
+	int		count;
+	int		ret;
 
 	if (argc <= 1)
 		return (0);
 	args = get_args(argc, argv, &count);
 	if (!args)
-		return (0);
+		return (-1);
 	if (count == 0)
-	{
-		if(argc == 2)
-			free_args(args);
-		return (0);
-	}
-	stack_num = malloc(sizeof(int) * count);
-	if (!stack_num)
-	{
-		if(argc == 2)
-			free_args(args);
-		return (0);
-	}
-	if (!fill_stack_num(stack_num, args))
-	{
-		free(stack_num);
-		if(argc == 2)
-			free_args(args);
-		return (0);
-	}
-	ps->a = create_stack(stack_num, count);
-	free(stack_num);
+		ret = -1;
+	else
+		ret = build_stack(args, count, ps);
 	if (argc == 2)
 		free_args(args);
-	if (!ps->a)
-		return (0);
-	if (check_errors(ps->a))
-	{
-		free_stack(&ps->a);
-		return (0);
-	}
-	ps->size = count;
-	return (1);
+	return (ret);
 }

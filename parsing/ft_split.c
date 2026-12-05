@@ -20,7 +20,7 @@ static int	count_word(char const *s, char c)
 	count = 0;
 	in_word = 0;
 	while (*s != '\0')
-    {
+	{
 		if (*s != c && !in_word)
 		{
 			count++;

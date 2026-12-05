@@ -56,7 +56,7 @@ int	parse_num(char *str, int *result)
 	long	number;
 	int		i;
 	int		sign;
-    long    limit;
+	long	limit;
 
 	i = 0;
 	number = 0;
@@ -65,11 +65,9 @@ int	parse_num(char *str, int *result)
 	sign = get_sign(str, &i);
 	if (sign == 0)
 		return (0);
-        limit=(long)INT_MAX+(sign==-1);
-	
-	            if(!parse_digits(str,&i,&number,limit))
-                    return(0);
-	
+	limit = (long)INT_MAX + (sign == -1);
+	if (!parse_digits(str, &i, &number, limit))
+		return (0);
 	*result = (int)(number * sign);
 	return (1);
 }

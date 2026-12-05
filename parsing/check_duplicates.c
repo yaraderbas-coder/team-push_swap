@@ -19,14 +19,14 @@ int	has_duplicates(t_stack *stack)
 	current = stack;
 	while (current != NULL)
 	{
-		checker = current -> next;
+		checker = current->next;
 		while (checker != NULL)
 		{
-			if (current -> value == checker -> value)
+			if (current->value == checker->value)
 				return (1);
-			checker = checker -> next;
+			checker = checker->next;
 		}
-		current = current -> next;
+		current = current->next;
 	}
 	return (0);
 }

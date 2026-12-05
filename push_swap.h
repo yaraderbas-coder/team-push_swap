@@ -6,7 +6,7 @@
 /*   By: yderbas <yderbas@learner.42.tech>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:37:15 by yderbas           #+#    #+#             */
-/*   Updated: 2026/12/02 10:30:02 by yderbas          ###   ########.fr       */
+/*   Updated: 2026/12/05 18:36:42 by yderbas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #ifndef PUSH_SWAP_H
@@ -59,6 +59,9 @@ void print_disorder(t_push_swap *ps);
 void print_bench(t_push_swap *ps);
 void	simple_sort(t_push_swap *ps);
 int    stack_size(t_stack *stack);
+int ft_strncmp(const char *s1, const char *s2, size_t n);
+void    init_ps(t_push_swap *ps);
+int     parse_flags(int argc, char **argv, t_push_swap *ps);
 
 #endif
 

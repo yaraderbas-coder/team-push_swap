@@ -6,7 +6,7 @@
 /*   By: yderbas <yderbas@learner.42.tech>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 14:15:10 by yderbas           #+#    #+#             */
-/*   Updated: 2026/11/21 13:13:20 by yderbas          ###   ########.fr       */
+/*   Updated: 2026/12/10 17:25:53 by yderbas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include "push_swap.h"
@@ -62,6 +62,7 @@ void	free_stack(t_stack **stc)
 		free(temp);
 	}
 }
+
 int	stack_size(t_stack *stack)
 {
 	int	i;

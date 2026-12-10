@@ -18,26 +18,26 @@ static int	push_stack(t_stack **src, t_stack **dest)
 	if (!src || !*src)
 		return (0);
 	temp = *src;
-	*src = (*src) -> next;
-	temp -> next = *dest;
+	*src = (*src)->next;
+	temp->next = *dest;
 	*dest = temp;
 	return (1);
 }
 
-void	pb(t_push_swap*ps)
+void	pb(t_push_swap *ps)
 {
-	if (push_stack(&ps->a,&ps->b))
-    {
-        ps->count[4]++;
+	if (push_stack(&ps->a, &ps->b))
+	{
+		ps->count[4]++;
 		write(1, "pb\n", 3);
-}
+	}
 }
 
-void	pa(t_push_swap*ps)
+void	pa(t_push_swap *ps)
 {
 	if (push_stack(&ps->b, &ps->a))
-    {
-        ps->count[3]++;
+	{
+		ps->count[3]++;
 		write(1, "pa\n", 3);
-    }
+	}
 }

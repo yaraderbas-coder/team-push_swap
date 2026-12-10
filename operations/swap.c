@@ -19,32 +19,32 @@ static int	swap_stack(t_stack **stack)
 	if (!stack || !*stack || !(*stack)->next)
 		return (0);
 	first = *stack;
-	sec = first -> next;
-	first -> next = sec ->next;
-	sec ->next = first;
+	sec = first->next;
+	first->next = sec->next;
+	sec->next = first;
 	*stack = sec;
 	return (1);
 }
 
-void	sa(t_push_swap*ps)
+void	sa(t_push_swap *ps)
 {
 	if (swap_stack(&ps->a))
-    {  
-        ps->count[0]++;
-		write (1, "sa\n", 3);
-}
+	{
+		ps->count[0]++;
+		write(1, "sa\n", 3);
+	}
 }
 
-void	sb(t_push_swap*ps)
+void	sb(t_push_swap *ps)
 {
 	if (swap_stack(&ps->b))
-    {
-        ps->count[1]++;
-		write (1, "sb\n", 3);
-}
+	{
+		ps->count[1]++;
+		write(1, "sb\n", 3);
+	}
 }
 
-void	ss(t_push_swap*ps)
+void	ss(t_push_swap *ps)
 {
 	int	a;
 	int	b;
@@ -52,8 +52,8 @@ void	ss(t_push_swap*ps)
 	a = swap_stack(&ps->a);
 	b = swap_stack(&ps->b);
 	if (a || b)
-    {
-        ps->count[2]++;
-		write (1, "ss\n", 3);
-    }
+	{
+		ps->count[2]++;
+		write(1, "ss\n", 3);
+	}
 }

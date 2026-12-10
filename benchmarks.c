@@ -6,7 +6,7 @@
 /*   By: dalqutob <dalqutob@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 18:01:34 by dalqutob          #+#    #+#             */
-/*   Updated: 2026/11/28 14:46:15 by dalqutob         ###   ########.fr       */
+/*   Updated: 2026/12/10 17:26:22 by yderbas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include "push_swap.h"
@@ -65,7 +65,7 @@ void	print_operations(t_push_swap *ps)
 	int			total;
 	int			i;
 	const char	*names[11] = {"sa", "sb", "ss", "pa", "pb", "ra", "rb", "rr",
-			"rra", "rrb", "rrr"};
+		"rra", "rrb", "rrr"};
 
 	total = total_operations(ps);
 	write_text("[bench] total_ops: ");

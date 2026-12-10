@@ -29,8 +29,8 @@ int	get_strategy(char *arg, t_push_swap *ps)
 
 int	choose_sort(t_push_swap *ps)
 {
-	if(!ps)
-		return(0);
+	if (!ps)
+		return (0);
 	if (ps->strategy == 1)
 		simple_sort(ps);
 	else if (ps->strategy == 2)

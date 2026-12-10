@@ -31,25 +31,25 @@ static int	rotate_stack(t_stack **stack)
 	return (1);
 }
 
-void	ra(t_push_swap*ps)
+void	ra(t_push_swap *ps)
 {
 	if (rotate_stack(&ps->a))
-    {
-        ps->count[5]++;
+	{
+		ps->count[5]++;
 		write(1, "ra\n", 3);
-    }
+	}
 }
 
-void	rb(t_push_swap*ps)
+void	rb(t_push_swap *ps)
 {
 	if (rotate_stack(&ps->b))
-    {
-        ps->count[6]++;
+	{
+		ps->count[6]++;
 		write(1, "rb\n", 3);
-}
+	}
 }
 
-void	rr(t_push_swap*ps)
+void	rr(t_push_swap *ps)
 {
 	int	a;
 	int	b;
@@ -57,8 +57,8 @@ void	rr(t_push_swap*ps)
 	a = rotate_stack(&ps->a);
 	b = rotate_stack(&ps->b);
 	if (a || b)
-{
-    ps->count[7]++;
-    write(1, "rr\n", 3);
-}
+	{
+		ps->count[7]++;
+		write(1, "rr\n", 3);
+	}
 }

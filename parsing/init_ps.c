@@ -15,14 +15,14 @@ void	init_ps(t_push_swap *ps)
 {
 	int	i;
 
-	i =0;
+	i = 0;
 	ps->b = NULL;
 	ps->a = NULL;
 	ps->size = 0;
 	ps->disorder = 0;
 	ps->bench = 0;
 	ps->strategy = 4;
-	while(i <= 10)
+	while (i <= 10)
 	{
 		ps->count[i] = 0;
 		i++;

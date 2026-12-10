@@ -34,25 +34,25 @@ static int	revres_rotate_stack(t_stack **stack)
 	return (1);
 }
 
-void	rra(t_push_swap*ps)
+void	rra(t_push_swap *ps)
 {
 	if (revres_rotate_stack(&ps->a))
-    {
-        ps->count[8]++;
+	{
+		ps->count[8]++;
 		write(1, "rra\n", 4);
-    }
+	}
 }
 
-void	rrb(t_push_swap*ps)
+void	rrb(t_push_swap *ps)
 {
 	if (revres_rotate_stack(&ps->b))
-    {
-        ps->count[9]++;
+	{
+		ps->count[9]++;
 		write(1, "rrb\n", 4);
-}
+	}
 }
 
-void	rrr(t_push_swap*ps)
+void	rrr(t_push_swap *ps)
 {
 	int	a;
 	int	b;
@@ -60,8 +60,8 @@ void	rrr(t_push_swap*ps)
 	a = revres_rotate_stack(&ps->a);
 	b = revres_rotate_stack(&ps->b);
 	if (a || b)
-    {
-        ps->count[10]++;
+	{
+		ps->count[10]++;
 		write(1, "rrr\n", 4);
-    }
+	}
 }

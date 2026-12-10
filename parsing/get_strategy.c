@@ -6,7 +6,7 @@
 /*   By: dalqutob <dalqutob@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 17:26:34 by dalqutob          #+#    #+#             */
-/*   Updated: 2026/12/05 15:57:56 by dalqutob         ###   ########.fr       */
+/*   Updated: 2026/12/10 13:28:11 by yderbas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,8 +29,8 @@ int	get_strategy(char *arg, t_push_swap *ps)
 
 int	choose_sort(t_push_swap *ps)
 {
-    if(!ps)
-        return(0);
+	if(!ps)
+		return(0);
 	if (ps->strategy == 1)
 		simple_sort(ps);
 	else if (ps->strategy == 2)

@@ -10,10 +10,10 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include"push_swap.h"
+#include "push_swap.h"
 
-void    print_bench(t_push_swap *ps)
+void	print_bench(t_push_swap *ps)
 {
-    print_disorder(ps);
-    print_operations(ps);
+	print_disorder(ps);
+	print_operations(ps);
 }

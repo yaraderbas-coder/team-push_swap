@@ -3,32 +3,48 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dalqutob <dalqutob@learner.42.tech>        +#+  +:+       +#+        */
+/*   By: yderbas <yderbas@learner.42.tech>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/14 12:59:47 by dalqutob          #+#    #+#             */
-/*   Updated: 2026/12/05 17:20:52 by yderbas          ###   ########.fr       */
+/*   Created: 2026/12/10 13:50:22 by yderbas           #+#    #+#             */
+/*   Updated: 2026/12/10 16:27:29 by yderbas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "push_swap.h"
-#include <stdio.h>
 
 int	main(int argc, char **argv)
 {
 	t_push_swap	ps;
-	t_stack		*tmp;
+	int			flags;
 	int			ret;
 
-	ps.a = NULL;
-	ps.b = NULL;
-	ret = parse_args(argc, argv, &ps);
-	printf("ret = %d\n", ret);
-	tmp = ps.a;
-	while (tmp)
+	init_ps(&ps);
+	flags = parse_flags(argc, argv, &ps);
+	if (flags == -1)
 	{
-		printf("%d ", tmp->value);
-		tmp = tmp->next;
+		print_error();
+		return (1);
 	}
-	printf("\n");
+	ret = parse_args(argc - flags, argv + flags, &ps);
+	if (ret == -1)
+	{
+		print_error();
+		return (1);
+	}
+	if (ret == 0)
+		return (0);
+	ps.disorder = compute_disorder(ps.a);
+	if (ps.disorder == 0)
+	{
+		free_stack(&ps.a);
+		free_stack(&ps.b);
+		return (0);
+	}
+	index_stack(ps.a);
+	choose_sort(&ps);
+	if (ps.bench == 1)
+		print_bench(&ps);
 	free_stack(&ps.a);
+	free_stack(&ps.b);
 	return (0);
 }

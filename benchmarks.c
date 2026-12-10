@@ -9,7 +9,8 @@
 /*   Updated: 2026/11/28 14:46:15 by dalqutob         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-#include"push_swap.h"
+#include "push_swap.h"
+
 static int	total_operations(t_push_swap *ps)
 {
 	int	i;
@@ -61,12 +62,10 @@ static void	write_text(const char *str)
 
 void	print_operations(t_push_swap *ps)
 {
-	int				total;
-	int				i;
-	const char		*names[11] = {
-		"sa", "sb", "ss", "pa", "pb",
-		"ra", "rb", "rr", "rra", "rrb", "rrr"
-	};
+	int			total;
+	int			i;
+	const char	*names[11] = {"sa", "sb", "ss", "pa", "pb", "ra", "rb", "rr",
+			"rra", "rrb", "rrr"};
 
 	total = total_operations(ps);
 	write_text("[bench] total_ops: ");

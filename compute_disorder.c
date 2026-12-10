@@ -21,7 +21,7 @@ static int	size_stack(t_stack *stack)
 	while (now != NULL)
 	{
 		i++;
-		now = now -> next;
+		now = now->next;
 	}
 	return (i);
 }
@@ -38,18 +38,18 @@ double	compute_disorder(t_stack *stack)
 	mistakes = 0;
 	while (current != NULL)
 	{
-		next_node = current -> next;
+		next_node = current->next;
 		while (next_node != NULL)
 		{
 			if (current->value > next_node->value)
 				mistakes += 1;
-			next_node = next_node -> next;
+			next_node = next_node->next;
 		}
-		current = current -> next;
+		current = current->next;
 	}
 	n = size_stack(stack);
 	total_pairs = n * (n - 1) / 2;
 	if (total_pairs == 0)
 		return (0);
-	return ((double) mistakes / total_pairs);
+	return ((double)mistakes / total_pairs);
 }

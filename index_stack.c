@@ -24,11 +24,11 @@ void	index_stack(t_stack *stack)
 		other = stack;
 		while (other != NULL)
 		{
-			if (other->value < current-> value)
+			if (other->value < current->value)
 				rank++;
-			other = other -> next;
+			other = other->next;
 		}
-		current -> index = rank;
-		current = current -> next;
+		current->index = rank;
+		current = current->next;
 	}
 }

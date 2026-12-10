@@ -18,9 +18,9 @@ t_stack	*new_node(int value)
 	new = malloc(sizeof(t_stack));
 	if (!new)
 		return (NULL);
-	new -> value = value;
-	new -> index = 0;
-	new -> next = NULL;
+	new->value = value;
+	new->index = 0;
+	new->next = NULL;
 	return (new);
 }
 
@@ -39,13 +39,13 @@ t_stack	*create_stack(int *numbers, int size)
 	i = 1;
 	while (i < size)
 	{
-		add -> next = new_node(numbers[i]);
-		if (!add -> next)
+		add->next = new_node(numbers[i]);
+		if (!add->next)
 		{
 			free_stack(&head);
 			return (NULL);
 		}
-		add = add ->next;
+		add = add->next;
 		i++;
 	}
 	return (head);
@@ -58,8 +58,8 @@ void	free_stack(t_stack **stc)
 	while (*stc)
 	{
 		temp = *stc;
-		*stc = (*stc) -> next;
-		free (temp);
+		*stc = (*stc)->next;
+		free(temp);
 	}
 }
 int	stack_size(t_stack *stack)
@@ -70,7 +70,7 @@ int	stack_size(t_stack *stack)
 	while (stack != NULL)
 	{
 		i++;
-		stack = stack -> next;
+		stack = stack->next;
 	}
 	return (i);
 }

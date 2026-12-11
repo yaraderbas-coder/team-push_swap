@@ -34,6 +34,8 @@ SRCS =  main.c\
 	parsing/parse_flags.c \
 	parsing/parse_number.c \
 	strategies/simple.c \
+	strategies/medium_sort.c \
+	strategies/sort_back.c \
 	strategies/complex_sort.c
 OBJS = $(SRCS:.c=.o)
 

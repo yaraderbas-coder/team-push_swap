@@ -22,6 +22,14 @@ typedef struct s_stack
 	int				index;
 	struct s_stack	*next;
 }					t_stack;
+typedef struct s_chunk
+{
+    int     count;
+    int     size;
+    int     start;
+    int     end;
+}           t_chunk;
+
 typedef struct s_push_swap
 {
 	t_stack			*a;
@@ -67,5 +75,10 @@ int					choose_sort(t_push_swap *ps);
 void				init_ps(t_push_swap *ps);
 void				print_error(void);
 void				medium_sort(t_push_swap *ps);
+int					find_max_index_b(t_stack *stack);
+int					find_max_position_b(t_stack *stack);
+void					push_max_to_a(t_push_swap *ps);
+void					sort_back_to_a(t_push_swap *ps);
+
 
 #endif

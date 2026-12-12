@@ -79,6 +79,7 @@ int					find_max_index_b(t_stack *stack);
 int					find_max_position_b(t_stack *stack);
 void					push_max_to_a(t_push_swap *ps);
 void					sort_back_to_a(t_push_swap *ps);
-
-
+void				adaptive_sort(t_push_swap *ps);
+void				write_text(const char *str);
+void				print_strategy(t_push_swap *ps);
 #endif

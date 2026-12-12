@@ -36,7 +36,9 @@ SRCS =  main.c\
 	strategies/simple.c \
 	strategies/medium_sort.c \
 	strategies/sort_back.c \
-	strategies/complex_sort.c
+	strategies/complex_sort.c\
+	strategies/adaptive.c\
+	print_strategy.c
 OBJS = $(SRCS:.c=.o)
 
 all: $(NAME)

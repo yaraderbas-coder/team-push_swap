@@ -48,7 +48,7 @@ static void	write_number(int n)
 	write(2, &buffer[i], 11 - i);
 }
 
-static void	write_text(const char *str)
+void	write_text(const char *str)
 {
 	int	i;
 
@@ -74,6 +74,8 @@ void	print_operations(t_push_swap *ps)
 	i = 0;
 	while (i < 11)
 	{
+		if(i == 0 || i == 5)
+			write_text("[bench] ");
 		write_text(names[i]);
 		write_text(": ");
 		write_number(ps->count[i]);

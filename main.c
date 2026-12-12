@@ -36,6 +36,8 @@ int	main(int argc, char **argv)
 	ps.disorder = compute_disorder(ps.a);
 	if (ps.disorder == 0)
 	{
+		if(ps.bench == 1)
+			print_bench(&ps);
 		free_stack(&ps.a);
 		free_stack(&ps.b);
 		return (0);

@@ -6,7 +6,7 @@
 /*   By: yderbas <yderbas@learner.42.tech>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:37:15 by yderbas           #+#    #+#             */
-/*   Updated: 2026/12/10 16:59:08 by yderbas          ###   ########.fr       */
+/*   Updated: 2026/12/16 14:34:01 by yderbas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #ifndef PUSH_SWAP_H
@@ -24,11 +24,11 @@ typedef struct s_stack
 }					t_stack;
 typedef struct s_chunk
 {
-    int     count;
-    int     size;
-    int     start;
-    int     end;
-}           t_chunk;
+	int				count;
+	int				size;
+	int				start;
+	int				end;
+}					t_chunk;
 
 typedef struct s_push_swap
 {
@@ -77,9 +77,10 @@ void				print_error(void);
 void				medium_sort(t_push_swap *ps);
 int					find_max_index_b(t_stack *stack);
 int					find_max_position_b(t_stack *stack);
-void					push_max_to_a(t_push_swap *ps);
-void					sort_back_to_a(t_push_swap *ps);
+void				push_max_to_a(t_push_swap *ps);
+void				sort_back_to_a(t_push_swap *ps);
 void				adaptive_sort(t_push_swap *ps);
 void				write_text(const char *str);
 void				print_strategy(t_push_swap *ps);
+void				small_sort(t_push_swap *ps);
 #endif

@@ -6,7 +6,7 @@
 /*   By: dalqutob <dalqutob@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 18:01:34 by dalqutob          #+#    #+#             */
-/*   Updated: 2026/12/10 17:26:22 by yderbas          ###   ########.fr       */
+/*   Updated: 2026/12/16 12:52:13 by yderbas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include "push_swap.h"
@@ -74,7 +74,7 @@ void	print_operations(t_push_swap *ps)
 	i = 0;
 	while (i < 11)
 	{
-		if(i == 0 || i == 5)
+		if (i == 0 || i == 5)
 			write_text("[bench] ");
 		write_text(names[i]);
 		write_text(": ");

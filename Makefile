@@ -6,7 +6,7 @@
 #    By: yderbas <yderbas@learner.42.tech>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/10 13:35:59 by yderbas           #+#    #+#              #
-#    Updated: 2026/12/10 16:28:17 by yderbas          ###   ########.fr        #
+#    Updated: 2026/12/16 14:34:32 by yderbas          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -18,8 +18,8 @@ SRCS =  main.c\
 	stack.c \
 	index_stack.c \
 	compute_disorder.c \
-	benchmarks.c \
-	print_bench.c \
+	bench/benchmarks.c \
+	bench/print_bench.c \
 	operations/push.c \
 	operations/swap.c \
 	operations/rotate.c \
@@ -38,7 +38,8 @@ SRCS =  main.c\
 	strategies/sort_back.c \
 	strategies/complex_sort.c\
 	strategies/adaptive.c\
-	print_strategy.c
+	bench/print_strategy.c\
+	strategies/small_sort.c
 OBJS = $(SRCS:.c=.o)
 
 all: $(NAME)

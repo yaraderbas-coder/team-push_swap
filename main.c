@@ -34,17 +34,16 @@ static void	helper(t_push_swap *ps)
 int	main(int argc, char **argv)
 {
 	t_push_swap	ps;
-	int			flags;
 	int			ret;
 
 	init_ps(&ps);
-	flags = parse_flags(argc, argv, &ps);
-	if (flags == -1)
+	argc = parse_flags(argc, argv, &ps);
+	if (argc == -1)
 	{
 		print_error();
 		return (1);
 	}
-	ret = parse_args(argc - flags, argv + flags, &ps);
+	ret = parse_args(argc, argv, &ps);
 	if (ret == -1)
 	{
 		print_error();

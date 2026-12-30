@@ -6,7 +6,7 @@
 /*   By: yderbas <yderbas@learner.42.tech>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:37:15 by yderbas           #+#    #+#             */
-/*   Updated: 2026/12/16 14:34:01 by yderbas          ###   ########.fr       */
+/*   Updated: 2026/12/24 17:20:22 by dalqutob         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #ifndef PUSH_SWAP_H
@@ -75,7 +75,6 @@ int					choose_sort(t_push_swap *ps);
 void				init_ps(t_push_swap *ps);
 void				print_error(void);
 void				medium_sort(t_push_swap *ps);
-int					find_max_index_b(t_stack *stack);
 int					find_max_position_b(t_stack *stack);
 void				push_max_to_a(t_push_swap *ps);
 void				sort_back_to_a(t_push_swap *ps);

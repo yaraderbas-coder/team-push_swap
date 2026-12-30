@@ -6,29 +6,11 @@
 /*   By: yderbas <yderbas@learner.42.tech>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 12:57:27 by yderbas           #+#    #+#             */
-/*   Updated: 2026/12/16 12:57:29 by yderbas          ###   ########.fr       */
+/*   Updated: 2026/12/24 17:19:35 by dalqutob         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-
-int	find_max_index_b(t_stack *stack)
-{
-	int		max;
-	t_stack	*current;
-
-	if (!stack)
-		return (0);
-	max = stack->index;
-	current = stack;
-	while (current != NULL)
-	{
-		if (current->index > max)
-			max = current->index;
-		current = current->next;
-	}
-	return (max);
-}
 
 int	find_max_position_b(t_stack *stack)
 {

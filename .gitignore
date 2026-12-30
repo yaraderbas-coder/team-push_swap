@@ -1,0 +1,10 @@
+
+# Object files
+*.o
+
+# Vim temporary files
+*.swp
+*.swo
+
+# Executable
+/push_swap

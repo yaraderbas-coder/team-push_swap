@@ -20,6 +20,8 @@ static void	write_complexity(t_push_swap *ps)
 		write_text("O(n√n)");
 	else if (ps->strategy == 3)
 		write_text("O(n log n)");
+	else if (ps->size <= 5)
+		write_text("O(n²)");
 	else if (ps->disorder < 0.2)
 		write_text("O(n²)");
 	else if (ps->disorder < 0.5)
